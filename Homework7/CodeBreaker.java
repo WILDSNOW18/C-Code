@@ -102,7 +102,7 @@ public class CodeBreaker {
                 {
                     correctChar++;
                     //System.out.println("breaking: " + codeArray[j]);
-                    //System.out.println("Breaking");
+                    System.out.println("Breaking");
                     codeArray[i] = '1';
                     guessArray[j] = '2';
                     break;
